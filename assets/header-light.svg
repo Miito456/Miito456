@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Miguel Ramos — Full-Stack Developer &amp; Systems Engineer">
+  <rect x="1" y="1" width="1198" height="298" rx="12" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1" />
+
+  <line x1="48" y1="62" x2="1152" y2="62" stroke="#D0D7DE" stroke-width="1" />
+  <line x1="48" y1="238" x2="1152" y2="238" stroke="#D0D7DE" stroke-width="1" />
+  <line x1="920" y1="88" x2="920" y2="212" stroke="#D0D7DE" stroke-width="1" />
+
+  <text x="48" y="39" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="2.2">00 / PROFILE</text>
+  <text x="1152" y="39" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.8">MEXICO · FULL-STACK &amp; SYSTEMS ENGINEERING</text>
+
+  <text x="48" y="146" fill="#111827" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="400" letter-spacing="-0.5">Miguel Ramos</text>
+  <text x="48" y="190" fill="#1F2937" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Full-Stack Developer &amp; Systems Engineer</text>
+
+  <text x="948" y="118" fill="#6E7781" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2">DISCIPLINE</text>
+  <text x="948" y="144" fill="#1F2937" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Frontend · Backend</text>
+  <text x="948" y="168" fill="#1F2937" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14">Systems · WebGL Motion</text>
+  <text x="948" y="198" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="1.6">MX · REMOTE READY</text>
+
+  <circle cx="54" cy="269" r="4" fill="#1A7F37" />
+  <text x="68" y="273" fill="#1F2937" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.8">OPEN TO OPPORTUNITIES</text>
+  <text x="1152" y="273" text-anchor="end" fill="#57606A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.6">MRAMOSDEV21@GMAIL.COM</text>
+</svg>
